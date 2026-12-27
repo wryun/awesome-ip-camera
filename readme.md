@@ -55,6 +55,10 @@ See also [NVR section](#nvr).
 - [Onvier - IP Camera Monitor](https://www.ipcent.com/mobile/onvifer)
 - [libonvif](https://github.com/sr99622/libonvif) - includes client applications
 
+### Camera data
+
+- [Camera model lookup](https://www.dimitec.ca/camera-lookup/) - RTSP address, ports and ONVIF profiles by model number, 19,169 models from 65 brands
+
 ## NVR or Management
 
 - [Home Assistant WebRTC](https://github.com/AlexxIT/WebRTC)
